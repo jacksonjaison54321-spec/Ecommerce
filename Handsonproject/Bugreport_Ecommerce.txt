@@ -1,0 +1,52 @@
+# E-Commerce Website – Bug Reports
+
+## 1. Introduction
+
+This document contains the bug reporting details for the E-Commerce website tested using Selenium WebDriver with Java.
+
+The testing process focuses on user registration, form validation, checkbox selection, password visibility, account creation, and logout functionality.
+
+## 2. Application Details
+
+- **Application:** E-Commerce Test Store
+- **Website:** https://teststore.automationtesting.co.uk/
+- **Testing Tool:** Selenium WebDriver
+- **Programming Language:** Java
+- **Browser:** Google Chrome
+- **Testing Type:** Manual and Automation Testing
+
+## 3. Bug Report Summary
+
+The following test scenarios are identified for defect verification.
+
+| Bug ID | Test Scenario | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| BUG_001 | Registration with invalid email | Application should reject an invalid email address | To be verified | Not Tested |
+| BUG_002 | Registration with empty mandatory fields | Application should display appropriate validation messages | To be verified | Not Tested |
+| BUG_003 | Login with incorrect password | Application should display an appropriate error message | To be verified | Not Tested |
+| BUG_004 | Login with empty credentials | Application should prevent login and display validation messages | To be verified | Not Tested |
+
+## 4. Additional Testing Scenarios
+
+The following scenarios can be tested to identify potential application defects:
+
+1. Verify whether the registration form accepts invalid email formats.
+2. Verify whether mandatory registration fields allow empty values.
+3. Verify whether the login page accepts incorrect passwords.
+4. Verify whether the login form displays validation messages for empty credentials.
+5. Verify whether the password visibility button correctly shows and hides the password.
+6. Verify whether the user is successfully redirected to the login page after logout.
+
+## 5. Bug Severity Classification
+
+- **High:** Critical functionality is affected.
+- **Medium:** Important functionality is partially affected.
+- **Low:** Minor UI or usability issues.
+
+## 6. Conclusion
+
+The E-Commerce website testing project covers important customer registration and login-related functionalities using Selenium WebDriver with Java.
+
+Additional negative test scenarios are identified to verify application validation and error-handling behavior.
+
+Any defects discovered during testing should be documented with their actual results, severity, and supporting screenshots.
